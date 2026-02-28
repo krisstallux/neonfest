@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEON PULSE FEST 2026 — 3 Days of Music, Art & Experience</title>
+    <meta name="description"
+        content="NEON PULSE FEST — the most immersive music festival of 2026. 3 days, 50+ artists, 4 stages. July 18-20, 2026.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ===== BEAT COLLECTOR OVERLAY ===== -->
+    <div class="beat-counter" id="beatCounter">
+        <span class="beat-counter__icon">🎵</span>
+        <span class="beat-counter__num" id="beatNum">0</span>
+        <span class="beat-counter__label">/ 10 beats</span>
+        <div class="beat-counter__bar">
+            <div class="beat-counter__progress" id="beatProgress"></div>
+        </div>
+    </div>
+
+    <!-- ===== HEADER ===== -->
+    <header class="header" id="header">
+        <div class="header__inner">
+            <a href="#" class="header__logo">
+                <span class="header__logo-neon">NEON</span>
+                <span class="header__logo-pulse">PULSE</span>
+            </a>
+            <nav class="header__nav" id="nav">
+                <a href="#lineup" class="header__link">Lineup</a>
+                <a href="#schedule" class="header__link">Schedule</a>
+                <a href="#map" class="header__link">Map</a>
+                <a href="#tickets" class="header__link">Tickets</a>
+                <a href="#faq" class="header__link">FAQ</a>
+            </nav>
+            <a href="#tickets" class="header__cta" id="headerCta">
+                <span class="header__cta-pulse"></span>
+                GET TICKETS
+            </a>
+            <button class="header__burger" id="burger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ===== MOBILE NAV ===== -->
+    <div class="mobile-nav" id="mobileNav">
+        <a href="#lineup" class="mobile-nav__link">Lineup</a>
+        <a href="#schedule" class="mobile-nav__link">Schedule</a>
+        <a href="#map" class="mobile-nav__link">Map</a>
+        <a href="#tickets" class="mobile-nav__link">Tickets</a>
+        <a href="#faq" class="mobile-nav__link">FAQ</a>
+        <a href="#tickets" class="mobile-nav__cta">GET TICKETS</a>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <canvas class="hero__canvas" id="heroCanvas"></canvas>
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+            <div class="hero__badge">
+                <span class="hero__badge-dot"></span>
+                JULY 18 — 20, 2026 · LOS ANGELES
+            </div>
+            <h1 class="hero__title">
+                <span class="hero__title-line hero__title-line--1">NEON</span>
+                <span class="hero__title-line hero__title-line--2">PULSE</span>
+                <span class="hero__title-line hero__title-line--3">FEST</span>
+            </h1>
+            <p class="hero__subtitle">3 DAYS · 50 ARTISTS · 1 UNFORGETTABLE EXPERIENCE</p>
+
+            <div class="hero__countdown" id="countdown">
+                <div class="countdown__item">
+                    <span class="countdown__num" id="countDays">000</span>
+                    <span class="countdown__label">DAYS</span>
+                </div>
+                <div class="countdown__sep">:</div>
+                <div class="countdown__item">
+                    <span class="countdown__num" id="countHours">00</span>
+                    <span class="countdown__label">HOURS</span>
+                </div>
+                <div class="countdown__sep">:</div>
+                <div class="countdown__item">
+                    <span class="countdown__num" id="countMins">00</span>
+                    <span class="countdown__label">MINS</span>
+                </div>
+                <div class="countdown__sep">:</div>
+                <div class="countdown__item">
+                    <span class="countdown__num" id="countSecs">00</span>
+                    <span class="countdown__label">SECS</span>
+                </div>
+            </div>
+
+            <div class="hero__actions">
+                <a href="#tickets" class="btn btn--neon">Get Tickets</a>
+                <a href="#lineup" class="btn btn--ghost">Explore Lineup</a>
+            </div>
+        </div>
+        <div class="hero__scroll">
+            <div class="hero__scroll-mouse">
+                <div class="hero__scroll-dot"></div>
+            </div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee">
+        <div class="marquee__track">
+            <span>✦ ELECTRONIC ✦ HIP-HOP ✦ HOUSE ✦ TECHNO ✦ DRUM & BASS ✦ INDIE ✦ POP ✦ R&B ✦ LIVE ACTS ✦ DJ SETS ✦
+                ELECTRONIC ✦ HIP-HOP ✦ HOUSE ✦ TECHNO ✦ DRUM & BASS ✦ INDIE ✦ POP ✦ R&B ✦ LIVE ACTS ✦ DJ SETS
+                ✦&nbsp;</span>
+            <span>✦ ELECTRONIC ✦ HIP-HOP ✦ HOUSE ✦ TECHNO ✦ DRUM & BASS ✦ INDIE ✦ POP ✦ R&B ✦ LIVE ACTS ✦ DJ SETS ✦
+                ELECTRONIC ✦ HIP-HOP ✦ HOUSE ✦ TECHNO ✦ DRUM & BASS ✦ INDIE ✦ POP ✦ R&B ✦ LIVE ACTS ✦ DJ SETS
+                ✦&nbsp;</span>
+        </div>
+    </div>
+
+    <!-- ===== LINEUP ===== -->
+    <section class="lineup" id="lineup">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">✦ The Artists</span>
+                <h2 class="section-title">2026 <span class="gradient-text">Lineup</span></h2>
+                <p class="section-desc">50+ artists across 4 stages. Here are our headliners.</p>
+            </div>
+            <div class="lineup__grid">
+                <article class="artist-card reveal" data-tilt>
+                    <div class="artist-card__img">
+                        <div class="artist-card__gradient" style="--accent: #a855f7;"></div>
+                        <div class="artist-card__initials">AX</div>
+                    </div>
+                    <div class="artist-card__body">
+                        <span class="artist-card__tag" style="--tag-color: #a855f7;">ELECTRONIC</span>
+                        <h3 class="artist-card__name">AURORA XENITH</h3>
+                        <p class="artist-card__desc">Grammy-nominated electronic producer known for ethereal soundscapes
+                        </p>
+                    </div>
+                    <div class="artist-card__glow" style="--glow-color: #a855f7;"></div>
+                </article>
+
+                <article class="artist-card reveal" data-tilt>
+                    <div class="artist-card__img">
+                        <div class="artist-card__gradient" style="--accent: #06b6d4;"></div>
+                        <div class="artist-card__initials">VX</div>
+                    </div>
+                    <div class="artist-card__body">
+                        <span class="artist-card__tag" style="--tag-color: #06b6d4;">TECHNO</span>
+                        <h3 class="artist-card__name">VORTEX</h3>
+                        <p class="artist-card__desc">Berlin-based techno legend with 20 years of underground sets</p>
+                    </div>
+                    <div class="artist-card__glow" style="--glow-color: #06b6d4;"></div>
+                </article>
+
+                <article class="artist-card reveal" data-tilt>
+                    <div class="artist-card__img">
+                        <div class="artist-card__gradient" style="--accent: #ec4899;"></div>
+                        <div class="artist-card__initials">LN</div>
+                    </div>
+                    <div class="artist-card__body">
+                        <span class="artist-card__tag" style="--tag-color: #ec4899;">POP / R&B</span>
+                        <h3 class="artist-card__name">LUNA NOIR</h3>
+                        <p class="artist-card__desc">Chart-topping vocalist blending R&B with futuristic pop production
+                        </p>
+                    </div>
+                    <div class="artist-card__glow" style="--glow-color: #ec4899;"></div>
+                </article>
+
+                <article class="artist-card reveal" data-tilt>
+                    <div class="artist-card__img">
+                        <div class="artist-card__gradient" style="--accent: #f59e0b;"></div>
+                        <div class="artist-card__initials">BZ</div>
+                    </div>
+                    <div class="artist-card__body">
+                        <span class="artist-card__tag" style="--tag-color: #f59e0b;">HIP-HOP</span>
+                        <h3 class="artist-card__name">BLAZE ZERO</h3>
+                        <p class="artist-card__desc">Multi-platinum rapper bringing raw energy and lyrical mastery</p>
+                    </div>
+                    <div class="artist-card__glow" style="--glow-color: #f59e0b;"></div>
+                </article>
+
+                <article class="artist-card reveal" data-tilt>
+                    <div class="artist-card__img">
+                        <div class="artist-card__gradient" style="--accent: #10b981;"></div>
+                        <div class="artist-card__initials">SK</div>
+                    </div>
+                    <div class="artist-card__body">
+                        <span class="artist-card__tag" style="--tag-color: #10b981;">DRUM & BASS</span>
+                        <h3 class="artist-card__name">SKYBREAK</h3>
+                        <p class="artist-card__desc">Liquid DnB pioneer pushing the boundaries of 170bpm</p>
+                    </div>
+                    <div class="artist-card__glow" style="--glow-color: #10b981;"></div>
+                </article>
+
+                <article class="artist-card reveal" data-tilt>
+                    <div class="artist-card__img">
+                        <div class="artist-card__gradient" style="--accent: #8b5cf6;"></div>
+                        <div class="artist-card__initials">NV</div>
+                    </div>
+                    <div class="artist-card__body">
+                        <span class="artist-card__tag" style="--tag-color: #8b5cf6;">HOUSE</span>
+                        <h3 class="artist-card__name">NOVA WAVE</h3>
+                        <p class="artist-card__desc">Ibiza-resident deep house selector with a cult following</p>
+                    </div>
+                    <div class="artist-card__glow" style="--glow-color: #8b5cf6;"></div>
+                </article>
+            </div>
+            <div class="lineup__more">
+                <span class="lineup__more-text">+ 44 more artists</span>
+                <a href="#" class="btn btn--ghost">View Full Lineup →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SCHEDULE ===== -->
+    <section class="schedule" id="schedule">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">✦ The Program</span>
+                <h2 class="section-title">Festival <span class="gradient-text">Schedule</span></h2>
+            </div>
+            <div class="schedule__tabs" id="scheduleTabs">
+                <button class="schedule__tab active" data-day="1">
+                    <span class="schedule__tab-day">DAY 1</span>
+                    <span class="schedule__tab-date">FRI · JUL 18</span>
+                </button>
+                <button class="schedule__tab" data-day="2">
+                    <span class="schedule__tab-day">DAY 2</span>
+                    <span class="schedule__tab-date">SAT · JUL 19</span>
+                </button>
+                <button class="schedule__tab" data-day="3">
+                    <span class="schedule__tab-day">DAY 3</span>
+                    <span class="schedule__tab-date">SUN · JUL 20</span>
+                </button>
+            </div>
+            <div class="schedule__content">
+                <!-- Day 1 -->
+                <div class="schedule__day active" data-day="1">
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">16:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--main">MAIN STAGE</span>
+                            <h3 class="schedule__artist">SKYBREAK</h3>
+                            <p class="schedule__genre">Drum & Bass · Opening Set</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">18:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--neon">NEON ARENA</span>
+                            <h3 class="schedule__artist">NOVA WAVE</h3>
+                            <p class="schedule__genre">Deep House · Sunset Session</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">20:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--main">MAIN STAGE</span>
+                            <h3 class="schedule__artist">BLAZE ZERO</h3>
+                            <p class="schedule__genre">Hip-Hop · Live Band</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">22:30</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--pulse">PULSE TENT</span>
+                            <h3 class="schedule__artist">DJ PHANTOM</h3>
+                            <p class="schedule__genre">Techno · Late Night</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Day 2 -->
+                <div class="schedule__day" data-day="2">
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">15:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--chill">CHILL GARDEN</span>
+                            <h3 class="schedule__artist">ECHO DRIFT</h3>
+                            <p class="schedule__genre">Ambient · Sound Healing</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">17:30</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--neon">NEON ARENA</span>
+                            <h3 class="schedule__artist">VORTEX</h3>
+                            <p class="schedule__genre">Techno · Extended Set</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">20:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--main">MAIN STAGE</span>
+                            <h3 class="schedule__artist">LUNA NOIR</h3>
+                            <p class="schedule__genre">Pop / R&B · Full Production</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">23:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--pulse">PULSE TENT</span>
+                            <h3 class="schedule__artist">SUBSONIC</h3>
+                            <p class="schedule__genre">Bass Music · 3AM Closing</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Day 3 -->
+                <div class="schedule__day" data-day="3">
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">14:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--chill">CHILL GARDEN</span>
+                            <h3 class="schedule__artist">SOLAR FLARE</h3>
+                            <p class="schedule__genre">Indie Electronic · Live Setup</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">17:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--neon">NEON ARENA</span>
+                            <h3 class="schedule__artist">CIRCUIT BREAKER</h3>
+                            <p class="schedule__genre">Hard Techno · B2B Set</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">20:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--main">MAIN STAGE</span>
+                            <h3 class="schedule__artist">AURORA XENITH</h3>
+                            <p class="schedule__genre">Electronic · Closing Ceremony</p>
+                        </div>
+                    </div>
+                    <div class="schedule__item reveal">
+                        <div class="schedule__time">23:00</div>
+                        <div class="schedule__info">
+                            <span class="schedule__stage schedule__stage--pulse">PULSE TENT</span>
+                            <h3 class="schedule__artist">ALL ARTISTS</h3>
+                            <p class="schedule__genre">B2B · Grand Finale Until Dawn</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FESTIVAL MAP ===== -->
+    <section class="map" id="map">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">✦ Explore</span>
+                <h2 class="section-title">Festival <span class="gradient-text">Map</span></h2>
+                <p class="section-desc">Click a zone to learn more</p>
+            </div>
+            <div class="map__container">
+                <svg class="map__svg" viewBox="0 0 1000 500" id="festivalMap">
+                    <!-- Background -->
+                    <rect width="1000" height="500" rx="20" fill="#111118" />
+                    <rect x="5" y="5" width="990" height="490" rx="18" fill="none" stroke="#a855f733"
+                        stroke-width="1" />
+
+                    <!-- Main Stage -->
+                    <g class="map__zone" data-zone="main-stage" cursor="pointer">
+                        <rect x="350" y="30" width="300" height="120" rx="12" fill="#a855f715" stroke="#a855f7"
+                            stroke-width="2" />
+                        <text x="500" y="80" text-anchor="middle" fill="#a855f7" font-size="18" font-weight="700"
+                            font-family="Outfit">🎸 MAIN STAGE</text>
+                        <text x="500" y="105" text-anchor="middle" fill="#ffffff88" font-size="12"
+                            font-family="Inter">Capacity: 15,000</text>
+                        <rect x="350" y="30" width="300" height="120" rx="12" fill="transparent"
+                            class="map__zone-hover" />
+                    </g>
+
+                    <!-- Neon Arena -->
+                    <g class="map__zone" data-zone="neon-arena" cursor="pointer">
+                        <rect x="50" y="180" width="220" height="140" rx="12" fill="#06b6d415" stroke="#06b6d4"
+                            stroke-width="2" />
+                        <text x="160" y="240" text-anchor="middle" fill="#06b6d4" font-size="16" font-weight="700"
+                            font-family="Outfit">🎧 NEON ARENA</text>
+                        <text x="160" y="265" text-anchor="middle" fill="#ffffff88" font-size="12"
+                            font-family="Inter">Capacity: 5,000</text>
+                        <rect x="50" y="180" width="220" height="140" rx="12" fill="transparent"
+                            class="map__zone-hover" />
+                    </g>
+
+                    <!-- Pulse Tent -->
+                    <g class="map__zone" data-zone="pulse-tent" cursor="pointer">
+                        <rect x="730" y="180" width="220" height="140" rx="12" fill="#ec489915" stroke="#ec4899"
+                            stroke-width="2" />
+                        <text x="840" y="240" text-anchor="middle" fill="#ec4899" font-size="16" font-weight="700"
+                            font-family="Outfit">🔊 PULSE TENT</text>
+                        <text x="840" y="265" text-anchor="middle" fill="#ffffff88" font-size="12"
+                            font-family="Inter">Capacity: 3,000</text>
+                        <rect x="730" y="180" width="220" height="140" rx="12" fill="transparent"
+                            class="map__zone-hover" />
+                    </g>
+
+                    <!-- Chill Garden -->
+                    <g class="map__zone" data-zone="chill-garden" cursor="pointer">
+                        <rect x="350" y="200" width="300" height="100" rx="12" fill="#10b98115" stroke="#10b981"
+                            stroke-width="2" />
+                        <text x="500" y="245" text-anchor="middle" fill="#10b981" font-size="16" font-weight="700"
+                            font-family="Outfit">🌿 CHILL GARDEN</text>
+                        <text x="500" y="270" text-anchor="middle" fill="#ffffff88" font-size="12"
+                            font-family="Inter">Art · Yoga · Vibes</text>
+                        <rect x="350" y="200" width="300" height="100" rx="12" fill="transparent"
+                            class="map__zone-hover" />
+                    </g>
+
+                    <!-- Food Court -->
+                    <g class="map__zone" data-zone="food-court" cursor="pointer">
+                        <rect x="100" y="380" width="250" height="90" rx="12" fill="#f59e0b15" stroke="#f59e0b"
+                            stroke-width="2" />
+                        <text x="225" y="420" text-anchor="middle" fill="#f59e0b" font-size="16" font-weight="700"
+                            font-family="Outfit">🍔 FOOD COURT</text>
+                        <text x="225" y="445" text-anchor="middle" fill="#ffffff88" font-size="12"
+                            font-family="Inter">30+ Vendors · Craft Bars</text>
+                        <rect x="100" y="380" width="250" height="90" rx="12" fill="transparent"
+                            class="map__zone-hover" />
+                    </g>
+
+                    <!-- VIP Lounge -->
+                    <g class="map__zone" data-zone="vip-lounge" cursor="pointer">
+                        <rect x="650" y="380" width="250" height="90" rx="12" fill="#f59e0b15" stroke="#f59e0b"
+                            stroke-width="2" stroke-dasharray="8 4" />
+                        <text x="775" y="420" text-anchor="middle" fill="#f59e0b" font-size="16" font-weight="700"
+                            font-family="Outfit">👑 VIP LOUNGE</text>
+                        <text x="775" y="445" text-anchor="middle" fill="#ffffff88" font-size="12"
+                            font-family="Inter">Exclusive Access</text>
+                        <rect x="650" y="380" width="250" height="90" rx="12" fill="transparent"
+                            class="map__zone-hover" />
+                    </g>
+
+                    <!-- Connecting paths -->
+                    <line x1="270" y1="250" x2="350" y2="250" stroke="#ffffff22" stroke-width="1"
+                        stroke-dasharray="4" />
+                    <line x1="650" y1="250" x2="730" y2="250" stroke="#ffffff22" stroke-width="1"
+                        stroke-dasharray="4" />
+                    <line x1="500" y1="150" x2="500" y2="200" stroke="#ffffff22" stroke-width="1"
+                        stroke-dasharray="4" />
+                    <line x1="500" y1="300" x2="500" y2="380" stroke="#ffffff22" stroke-width="1"
+                        stroke-dasharray="4" />
+                </svg>
+
+                <!-- Map Zone Popup -->
+                <div class="map__popup" id="mapPopup">
+                    <button class="map__popup-close" id="mapPopupClose">✕</button>
+                    <h3 class="map__popup-title" id="mapPopupTitle"></h3>
+                    <p class="map__popup-desc" id="mapPopupDesc"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TICKETS ===== -->
+    <section class="tickets" id="tickets">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">✦ Get Yours</span>
+                <h2 class="section-title">Choose Your <span class="gradient-text">Experience</span></h2>
+                <p class="section-desc">Collect 10 beats 🎵 on this page to unlock the secret VIP tier!</p>
+            </div>
+            <div class="tickets__grid">
+                <!-- General -->
+                <div class="ticket-card reveal" id="ticketGeneral">
+                    <div class="ticket-card__badge">POPULAR</div>
+                    <h3 class="ticket-card__tier">GENERAL</h3>
+                    <div class="ticket-card__price">
+                        <span class="ticket-card__currency">$</span>
+                        <span class="ticket-card__amount">149</span>
+                        <span class="ticket-card__period">/ 3 days</span>
+                    </div>
+                    <ul class="ticket-card__perks">
+                        <li>Access to all 4 stages</li>
+                        <li>Festival wristband</li>
+                        <li>Food court access</li>
+                        <li>Free water stations</li>
+                        <li>Digital program</li>
+                    </ul>
+                    <a href="#" class="btn btn--neon ticket-card__btn">Buy Now</a>
+                </div>
+
+                <!-- Premium -->
+                <div class="ticket-card ticket-card--featured reveal" id="ticketPremium">
+                    <div class="ticket-card__badge ticket-card__badge--hot">🔥 BEST VALUE</div>
+                    <h3 class="ticket-card__tier">PREMIUM</h3>
+                    <div class="ticket-card__price">
+                        <span class="ticket-card__currency">$</span>
+                        <span class="ticket-card__amount">299</span>
+                        <span class="ticket-card__period">/ 3 days</span>
+                    </div>
+                    <ul class="ticket-card__perks">
+                        <li>Everything in General</li>
+                        <li>Premium viewing area</li>
+                        <li>Backstage tour (1 artist)</li>
+                        <li>Exclusive merch discount</li>
+                        <li>Express entry lane</li>
+                        <li>Charging stations access</li>
+                    </ul>
+                    <a href="#" class="btn btn--neon ticket-card__btn">Buy Now</a>
+                </div>
+
+                <!-- VIP (Locked) -->
+                <div class="ticket-card ticket-card--vip reveal" id="ticketVip">
+                    <div class="ticket-card__lock" id="vipLock">
+                        <div class="ticket-card__lock-icon">🔒</div>
+                        <p class="ticket-card__lock-text">Collect 10 beats to unlock</p>
+                        <div class="ticket-card__lock-progress">
+                            <div class="ticket-card__lock-bar" id="vipLockBar"></div>
+                        </div>
+                    </div>
+                    <div class="ticket-card__badge ticket-card__badge--vip">👑 EXCLUSIVE</div>
+                    <h3 class="ticket-card__tier">VIP</h3>
+                    <div class="ticket-card__price">
+                        <span class="ticket-card__currency">$</span>
+                        <span class="ticket-card__amount">599</span>
+                        <span class="ticket-card__period">/ 3 days</span>
+                    </div>
+                    <ul class="ticket-card__perks">
+                        <li>Everything in Premium</li>
+                        <li>VIP Lounge full access</li>
+                        <li>Meet & Greet with artists</li>
+                        <li>Free drinks & catering</li>
+                        <li>Private parking</li>
+                        <li>After-party access</li>
+                        <li>Limited edition NFT</li>
+                    </ul>
+                    <a href="#" class="btn btn--gold ticket-card__btn">Unlock & Buy</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-head">
+                <span class="section-label">✦ Need Help?</span>
+                <h2 class="section-title">Frequently <span class="gradient-text">Asked</span></h2>
+            </div>
+            <div class="faq__list" id="faqList">
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>What is the age requirement?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>NEON PULSE FEST is an 18+ event. Valid photo ID is required at entry. Attendees under 18 must
+                            be accompanied by a parent or legal guardian with a valid ticket.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Can I get a refund?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Tickets are refundable up to 30 days before the event (June 18, 2026). After that, tickets
+                            are transferable to another person but non-refundable. Contact support for transfers.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>What can I bring to the festival?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Bring your ticket (digital or printed), valid ID, sunscreen, comfortable shoes, and good
+                            vibes! Prohibited items include: glass bottles, professional cameras, drones, weapons, and
+                            illegal substances.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>Is there camping available?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Yes! We offer premium camping options with showers, charging stations, and a dedicated tent
+                            village. Camping passes are available as an add-on during checkout. Early bird camping sells
+                            out fast!</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>How do I get to the venue?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>Free shuttle buses run from downtown LA every 30 minutes. Uber/Lyft drop-off zone available.
+                            Paid parking on-site ($30/day, $70/3-day pass). VIP ticket holders get free parking.</p>
+                    </div>
+                </div>
+                <div class="faq__item">
+                    <button class="faq__question">
+                        <span>What about accessibility?</span>
+                        <span class="faq__icon">+</span>
+                    </button>
+                    <div class="faq__answer">
+                        <p>NEON PULSE FEST is fully accessible. We provide ADA-compliant viewing areas, accessible
+                            restrooms, sign language interpreters at Main Stage, and a dedicated accessibility team.
+                            Contact us in advance for specific needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA BAND ===== -->
+    <section class="cta-band">
+        <div class="container">
+            <div class="cta-band__content reveal">
+                <h2 class="cta-band__title">Ready to Feel<br>the <span class="gradient-text">Pulse</span>?</h2>
+                <p class="cta-band__desc">Join 25,000+ people for the most electrifying weekend of 2026.</p>
+                <a href="#tickets" class="btn btn--neon btn--lg">Get Your Tickets Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer__line-top"></div>
+        <div class="container footer__grid">
+            <div class="footer__col footer__col--brand">
+                <div class="footer__logo">
+                    <span class="header__logo-neon">NEON</span>
+                    <span class="header__logo-pulse">PULSE</span>
+                </div>
+                <p class="footer__tagline">3 Days. 50 Artists.<br>1 Unforgettable Experience.</p>
+                <div class="footer__socials">
+                    <a href="#" aria-label="Instagram" class="footer__social">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Twitter" class="footer__social">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="TikTok" class="footer__social">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube" class="footer__social">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Quick Links</h4>
+                <ul class="footer__links">
+                    <li><a href="#lineup">Lineup</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#map">Festival Map</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Info</h4>
+                <ul class="footer__links">
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Accessibility</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Press Kit</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Newsletter</h4>
+                <p class="footer__text">Get early bird offers and artist announcements.</p>
+                <form class="footer__form" id="newsletterForm">
+                    <input type="email" placeholder="your@email.com" class="footer__input" required>
+                    <button type="submit" class="footer__submit">→</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <span>© 2026 NEON PULSE FEST. All rights reserved.</span>
+            <span>Designed with 💜 and heavy bass</span>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
